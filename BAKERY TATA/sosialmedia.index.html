@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TataBakery | Social Links</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --pink-soft: #FFE5EC;
+            --pink-mid: #FFC2D1;
+            --pink-dark: #FB6F92;
+            --cream: #FFF8F9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--cream);
+            background-image: radial-gradient(var(--pink-mid) 0.8px, transparent 0.8px);
+            background-size: 24px 24px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        /* --- CONTAINER GLASSMORPHISM --- */
+        .container {
+            width: 100%;
+            max-width: 420px;
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            padding: 50px 25px;
+            border-radius: 50px;
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            box-shadow: 0 20px 50px rgba(251, 111, 146, 0.15);
+            text-align: center;
+            animation: fadeInUp 0.8s ease;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* --- PROFILE SECTION --- */
+        .profile-wrapper {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        /* Container Foto Logo */
+        .profile-pic {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            overflow: hidden; /* Memastikan foto tetap bulat */
+            border: 4px solid white;
+            box-shadow: 0 10px 20px rgba(251, 111, 146, 0.2);
+            background: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .profile-pic img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Agar foto tidak gepeng */
+        }
+
+        .badge-verified {
+            position: absolute;
+            bottom: 5px;
+            right: 5px;
+            background: white;
+            border-radius: 50%;
+            padding: 2px;
+            font-size: 1.2rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--pink-dark);
+            font-style: italic;
+            margin-bottom: 8px;
+        }
+
+        .bio {
+            font-size: 0.9rem;
+            color: #888;
+            margin-bottom: 35px;
+            letter-spacing: 1px;
+            font-weight: 300;
+        }
+
+        /* --- LINK BUTTONS --- */
+        .link-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 16px;
+            margin-bottom: 15px;
+            background: white;
+            color: var(--pink-dark);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 1px solid var(--pink-soft);
+            box-shadow: 0 5px 15px rgba(251, 111, 146, 0.05);
+        }
+
+        .link-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(251, 111, 146, 0.2);
+        }
+
+        /* Warna Khusus Hover */
+        .link-wa:hover { background-color: #25D366; color: white; border-color: #25D366; }
+        .link-ig:hover { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color: white; border-color: transparent; }
+        .link-tt:hover { background-color: #000; color: white; border-color: #000; }
+
+        .back-home {
+            background-color: var(--pink-soft);
+            border: none;
+            margin-top: 10px;
+            color: var(--pink-dark);
+        }
+
+        footer {
+            margin-top: 35px;
+            font-size: 0.75rem;
+            color: var(--pink-mid);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Foto Profil Logo -->
+        <div class="profile-wrapper">
+            <div class="profile-pic">
+                <!-- PASTIKAN FILE logotata1.jpg ADA DI FOLDER YANG SAMA -->
+                <img src="logotata1.jpg.jpg" alt="Logo TataBakery">
+            </div>
+            <div class="badge-verified">🌸</div>
+        </div>
+        
+        <h1>TataBakery.</h1>
+        <p class="bio">Baking memories, one slice at a time ✨</p>
+
+        <!-- Daftar Link -->
+        <a href="https://wa.me/6282140630126" target="_blank" class="link-item link-wa">
+            💬 WhatsApp Order
+        </a>
+
+        <a href="https://www.instagram.com/tatamhaa?igsh=dnN6ZXZjczVyd3hn" target="_blank" class="link-item link-ig">
+            📷 Instagram Catalog
+        </a>
+
+        <a href="https://www.tiktok.com/@dstaamha" target="_blank" class="link-item link-tt">
+            🎵 TikTok Trends
+        </a>
+
+        <!-- Tombol Kembali ke Web Utama -->
+        <a href="indexacc.html" class="link-item back-home">
+            🏠 Home
+        </a>
+
+        <footer>
+            &copy; 2026 TataBakery Official
+        </footer>
+    </div>
+
+</body>
+</html>
