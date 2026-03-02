@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TataBakery | Cerita</title>
+    <!-- Link Font Playfair Display & Quicksand -->
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    
+    <style>
+        /* --- TOMBOL KEMBALI AESTHETIC --- */
+        .btn-kembali {
+            position: fixed;
+            top: 30px;
+            left: 30px;
+            z-index: 100;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 25px;
+            background-color: #ffffff;
+            color: #FB6F92;
+            border: 2px solid #FFE5EC;
+            border-radius: 50px;
+            font-family: 'Quicksand', sans-serif;
+            font-weight: 700;
+            font-size: 0.9rem;
+            box-shadow: 0 4px 15px rgba(251, 111, 146, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .btn-kembali:hover {
+            background-color: #FB6F92;
+            color: #ffffff;
+            transform: translateX(-5px); /* Efek bergeser ke kiri */
+            box-shadow: 0 6px 20px rgba(251, 111, 146, 0.2);
+            border-color: #FB6F92;
+        }
+
+        /* --- CSS BAGIAN CERITA KAMI (Skrip Anda) --- */
+        .section-cerita {
+            padding: 100px 10%;
+            background-color: #ffffff;
+            font-family: 'Quicksand', sans-serif;
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            flex-wrap: wrap;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .cerita-visual {
+            flex: 1;
+            min-width: 320px;
+            max-width: 500px;
+            position: relative;
+        }
+
+        .cerita-visual img {
+            width: 100%;
+            border-radius: 30px;
+            display: block;
+            position: relative;
+            z-index: 2;
+            box-shadow: 0 15px 35px rgba(251, 111, 146, 0.1);
+        }
+
+        .bingkai-pink {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-color: #FFE5EC;
+            border-radius: 30px;
+            top: 25px;
+            left: -25px;
+            z-index: 1;
+        }
+
+        .cerita-konten {
+            flex: 1;
+            min-width: 320px;
+            max-width: 600px;
+        }
+
+        .label-tahun {
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: #FB6F92;
+            font-weight: 700;
+            font-size: 0.85rem;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .judul-cerita {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: #333;
+            margin-bottom: 25px;
+            line-height: 1.2;
+        }
+
+        .judul-cerita i {
+            color: #FB6F92;
+            font-weight: 400;
+        }
+
+        .teks-cerita {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: #5D4037;
+            margin-bottom: 20px;
+        }
+
+        .quote-misi {
+            margin-top: 35px;
+            padding: 25px;
+            border-left: 5px solid #FFC2D1;
+            font-style: italic;
+            color: #FB6F92;
+            background-color: #FFF8F9;
+            font-size: 1.2rem;
+            border-radius: 0 20px 20px 0;
+        }
+
+        @media (max-width: 768px) {
+            .section-cerita {
+                flex-direction: column;
+                text-align: center;
+                padding: 100px 5% 60px;
+            }
+            .bingkai-pink { display: none; }
+            .judul-cerita { font-size: 2.5rem; }
+            .btn-kembali { top: 20px; left: 20px; padding: 10px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Tombol Kembali -->
+    <a href="indexacc.html" class="btn-kembali">
+        <span>&larr;</span> Kembali
+    </a>
+
+    <section class="section-cerita" id="cerita">
+        <!-- Visual Gambar -->
+        <div class="cerita-visual">
+            <!-- Gunakan foto proses pemanggangan atau dapur Anda -->
+            <img src="logotata1.jpg.jpg" alt="Dapur TataBakery">
+            <div class="bingkai-pink"></div>
+        </div>
+
+        <!-- Narasi Teks -->
+        <div class="cerita-konten">
+            <span class="label-tahun">Sejak 2015</span>
+            <h2 class="judul-cerita">Dibuat dari Hati, <br>Untuk <i>Sahabat Tata</i>.</h2>
+            
+            <p class="teks-cerita">
+                TataBakery bermula dari sebuah dapur rumah kecil dan mimpi besar untuk menyajikan roti paling lembut di kota ini. 
+                Kami percaya bahwa rahasia kelezatan sejati bukan hanya pada resep, melainkan pada ketulusan saat mengaduk adonan.
+            </p>
+            
+            <p class="teks-cerita">
+                Setiap roti yang keluar dari oven kami menggunakan mentega premium, buah-buahan segar, dan tanpa sedikitpun bahan pengawet. 
+                Bagi kami, Anda bukan sekadar pelanggan, melainkan bagian dari cerita manis kami.
+            </p>
+
+            <div class="quote-misi">
+                "Misi kami sederhana: Memberikan alasan bagi Anda untuk tersenyum di setiap gigitan."
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
